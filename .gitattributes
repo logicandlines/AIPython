@@ -1,2 +1,4 @@
+*.ipynb linguist-documentation=true
 *.ipynb linguist-detectable=false
 *.py linguist-detectable=true
+*.py linguist-language=Python
